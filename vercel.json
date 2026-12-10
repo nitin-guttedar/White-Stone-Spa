@@ -2,25 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
   "cleanUrls": true,
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "has": [
-        {
-          "type": "host",
-          "value": "whitestonespa.com"
-        }
-      ],
-      "destination": "https://www.whitestonespa.com/$1",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/(google[a-zA-Z0-9]+\\.html)",
-      "destination": "/$1"
-    }
-  ],
   "headers": [
     {
       "source": "/assets/(.*)",
@@ -32,6 +13,7 @@
       ]
     },
     {
+      "source": "/(.*)\\.(ico|png|jpg|jpeg|webp|svg|css|js)",
       "source": "/(.*)\\.(ico|png|jpg|jpeg|webp|svg|woff2?|ttf|css|js)",
       "headers": [
         {

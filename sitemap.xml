@@ -3,107 +3,107 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.whitestonespa.com/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.whitestonespa.com/index.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- Core Main Pages -->
   <url>
-    <loc>https://www.whitestonespa.com/about.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/about</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/services.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/services</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/gallery.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/gallery</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/blogs.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/blogs</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/contact.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/contact</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
 
-  <!-- 10 Individual Treatment Services -->
+  <!-- Individual Treatment Services -->
   <url>
-    <loc>https://www.whitestonespa.com/aroma-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/aroma-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/full-body-spa-and-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/full-body-spa-and-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/thai-spa-and-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/thai-spa-and-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/deep-tissue-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/deep-tissue-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/swedish-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/swedish-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/couple-massage-and-spa.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/couple-massage-and-spa</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/jacuzzi-massage-and-spa.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/jacuzzi-massage-and-spa</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/steam-bath.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/steam-bath</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/signature-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/signature-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.whitestonespa.com/balinese-massage.html</loc>
-    <lastmod>2026-10-09</lastmod>
+    <loc>https://www.whitestonespa.com/balinese-massage</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.whitestonespa.com/hot-stone-massage</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
