@@ -14,6 +14,7 @@
 
 ## Core Pages
 - [Home](https://www.whitestonespa.com/): Overview of White Stone Spa in Vijayapura (Bijapur)
+- [White Stone Spa Bijapur](https://www.whitestonespa.com/spa-in-bijapur): Dedicated Bijapur (Vijayapura) location, services, and booking page
 - [About Us](https://www.whitestonespa.com/about): Facility standards, private AC suites, attached hot showers, and certified therapists
 - [All Services](https://www.whitestonespa.com/services): Complete menu of spa and massage therapies in Vijayapura (Bijapur)
 - [Gallery](https://www.whitestonespa.com/gallery): Genuine photographs of our reception, private suites, Jacuzzi, and steam room

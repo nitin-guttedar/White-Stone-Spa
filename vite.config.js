@@ -26,6 +26,7 @@ export default defineConfig({
         steam: resolve(__dirname, 'steam-bath.html'),
         swedish: resolve(__dirname, 'swedish-massage.html'),
         thai: resolve(__dirname, 'thai-spa-and-massage.html'),
+        bijapur: resolve(__dirname, 'spa-in-bijapur.html'),
       },
     },
   },
